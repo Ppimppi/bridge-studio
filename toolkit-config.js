@@ -1,4 +1,4 @@
 window.TOOLKIT_CONFIG = {
-    tool: "json-lens",
+    tool: "bridge-studio",
     apiBase: "https://toolkit-server.vercel.app"
 };
